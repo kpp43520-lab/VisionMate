@@ -1,0 +1,12 @@
+bin/
+obj/
+artifacts/
+*.user
+*.suo
+*.jph
+*.png
+*.mp4
+!docs/*.png
+!README*.png
+.vs/
+*.swp
