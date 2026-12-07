@@ -116,6 +116,3 @@ dotnet test tests/IndustrialVisionStudent.Tests/IndustrialVisionStudent.Tests.cs
 - [ ] 检测结果 Web 看板
 - [ ] OPC UA 通信
 
-## 许可证
-
-MIT
